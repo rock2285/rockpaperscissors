@@ -1,0 +1,32 @@
+#new
+{
+	height: 50px;
+	width: 100px;
+}
+
+.rock
+{
+	font-size: 72px;
+	height: 100px;
+	width: 60px;
+	background-image: url("rock-paper-scissors.jpg");
+	background-position: -90 0;
+}
+
+.paper
+{
+	font-size: 72px;
+	height: 100px;
+	width: 60px;
+	background-image: url("rock-paper-scissors.jpg");
+	background-position: -187 0;
+}
+
+.scissors
+{
+	font-size: 72px;
+	height: 100px;
+	width: 60px;
+	background-image: url("rock-paper-scissors.jpg");
+	background-position: 0 0;
+}

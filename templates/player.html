@@ -1,0 +1,32 @@
+{% load static %}
+<html>
+	<head>
+		<link href="{% static 'app.css'%}" rel="stylesheet" type="text/css"/>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+		<script src="{% static 'app.js'%}"></script>
+	</head>
+	<body>
+		<div style="background-color: {{player}}">
+		<h1 id="player">{{player}}</h1>
+			<table>
+				<tr>
+					<td><button id="player_rock" class="rock"></button></td>
+					<td><button id="player_paper" class="paper"></button></td>
+					<td><button id="player_scissors" class="scissors"></button></td>
+
+				</tr>
+			</table>
+		<h1 id="opponent">{{opponent}}</h1>
+			<table>
+				<tr>
+					<td><button id="opp_rock" class="rock"></button></td>
+					<td><button id="opp_paper" class="paper"></button></td>
+					<td><button id="opp_scissors" class="scissors"></button></td>
+
+				</tr>
+			</table>
+		</div>
+		<button type="button" id = "new">New game</button><br>
+		Winner: <div id="winner"></div>
+	</body>
+</html>
